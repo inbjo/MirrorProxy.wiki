@@ -9,6 +9,7 @@
 **日常使用 · Everyday use**
 
 - [客户端改源](Client-zh-CN) · [Client](Client)
+- [Agent Skill 与 MCP](Agent-Integration-zh-CN) · [Agent integration](Agent-Integration)
 - [Linux 系统与版本支持](System-Sources-zh-CN) · [Linux system sources](System-Sources)
 - [其他客户端安装方式](Distribution-zh-CN) · [Client installation](Distribution)
 - [支持的软件源](Proxy-Adapters-zh-CN) · [Sources](Proxy-Adapters)
@@ -28,3 +29,5 @@
 
 - [开发与路线图](Development-and-Roadmap-zh-CN) · [Development](Development-and-Roadmap)
 - [发布维护者配置](Release-Maintenance-zh-CN) · [Publisher setup](Release-Maintenance)
+
+- [Custom downloads](Custom-Downloads) / [自定义下载](Custom-Downloads-zh-CN)
